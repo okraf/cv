@@ -1,0 +1,11 @@
+extends: cv
+
+
+base:
+  font-size: 8
+
+sidebar:
+  font-size: 9
+  background-color: #FFFFFF
+  border-width: 0
+  padding: 0
