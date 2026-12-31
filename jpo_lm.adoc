@@ -1,34 +1,26 @@
-= Julien *Pollet*
-
-== DevOps [.red]#-# Cybersécurité
-
+= Julien Pollet: Consultant cybersécurité · Build SOC & automatisation
+:lang: fr
+:pdf-theme: lm-photo
+:pdf-themesdir: {docdir}/themes
+:pdf-fontsdir: {docdir}/fonts
 :hide-uri-scheme:
-:encoding: UTF-8
+:nofooter:
 
-[cols="10,40,10,40", grid="none", frame="none"]
-|===
-|Nationalité [.red]#:#|Française
-|Email [.red]#:#|julien@perceval.sh
-|Âge [.red]#:#|27 ans (05/09/1998)
-|Téléphone [.red]#:#|+33 6 75 41 80 52
-|Résidence [.red]#:#|Lannion (22300)
-|Site web [.red]#:#|www.perceval.sh
-|===
+[.pictos]
+telephone:: +33 6 75 41 80 52
+mail:: julien@perceval.sh
+lieu:: Lannion (22300)
+linkedin:: https://www.linkedin.com/in/julien-pollet[julien-pollet]
 
-Modalités [.red]#:# Présentiel à Rennes OK et disponible par semaines pleines (lun.-jeu./ven.)
-
-
-=== Lettre de motivation
-
-
-À [Ville], le {docdate}
-
+[.destinataire]
 À l’attention de [Madame / Monsieur] [Nom du recruteur] +
 [Nom de l’entreprise] +
-[Adresse de l’entreprise]
+[Adresse de l’entreprise] +
+ +
+À [Ville], le {docdate}
 
-
-[.blue]#*Objet*# [.red]#:# Candidature au poste d’Ingénieur DevOps / Cybersécurité
+[.objet]
+Objet : Candidature au poste d’Ingénieur DevOps / Cybersécurité
 
 Madame, Monsieur,
 

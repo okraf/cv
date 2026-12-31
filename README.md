@@ -35,33 +35,41 @@ gem install asciidoctor-pdf
 
 ### Usage
 
-#### Generate the PDF
+#### Generate the PDFs
 
 From the repository root:
 
 ```bash
-asciidoctor-pdf \
-  -a pdf-theme=cv \
-  -a pdf-themesdir=themes \
-  -a pdf-fontsdir=fonts \
-  jpo.adoc
+asciidoctor-pdf -r ./themes/cv-photo.rb jpo.adoc     # CV
+asciidoctor-pdf -r ./themes/lm-photo.rb jpo_lm.adoc  # cover letter
 ```
-
-The output file is usually `jpo.pdf` (depending on the input `.adoc` filename).
 
 #### Customize for your own CV
 
-- Edit `jpo.adoc` (or rename it, e.g. `cv.adoc`)
-- Adjust if needed:
-  - the theme in `themes/`
-  - the fonts in `fonts/`
-  - the command (input filename, `-a` options)
+- Text: `jpo.adoc` and `jpo_lm.adoc`. `[.lateral]` sections go to the black column, `[horizontal]` lists put the dates on the left
+- Photo: `img/photo-profil.jpg`
+- Icons: `img/pictos/`, with `[picto=name]` above a skill heading or a `[.pictos]` list (`name:: text`)
+- Sizes, colours, fonts and spacing: `themes/cv-photo-theme.yml` (`themes/lm-photo-theme.yml` for the letter)
 
-### Project structure (example)
+An error is reported when the text no longer fits on one page.
 
-- `jpo.adoc`: CV content
-- `themes/`: Asciidoctor PDF themes (e.g. `cv.yml`)
-- `fonts/`: fonts used by the theme
+### Themes
+
+| Theme | For | Command |
+|---|---|---|
+| `cv-photo` | CV with photo, black, white and gold | `asciidoctor-pdf -r ./themes/cv-photo.rb jpo.adoc` |
+| `lm-photo` | matching cover letter | `asciidoctor-pdf -r ./themes/lm-photo.rb jpo_lm.adoc` |
+| `cv` | classic CV, blue and red | `asciidoctor-pdf -a pdf-theme=cv -a pdf-themesdir=themes -a pdf-fontsdir=fonts _old/jpo.adoc` |
+| `lm` | classic cover letter | `asciidoctor-pdf -a pdf-theme=lm -a pdf-themesdir=themes -a pdf-fontsdir=fonts _old/jpo_lm.adoc` |
+
+The `.adoc` files are written for their own theme: start from `_old/` to use the classic ones.
+
+### Project structure
+
+- `jpo.adoc`, `jpo_lm.adoc`: CV and cover letter content
+- `themes/`: Asciidoctor PDF themes, and page layouts for the photo ones (`.rb`)
+- `fonts/`: fonts used by the themes
+- `_old/`: previous CV and cover letter
 
 ### Copyright / Credits
 

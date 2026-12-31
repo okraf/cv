@@ -1,0 +1,44 @@
+# Lettre de motivation : couleurs et polices du CV, mise en page de courrier (lm-photo.rb).
+extends: cv-photo
+
+page:
+  margin: [36, 76, 36, 76]
+
+base:
+  font-size: 10.8
+  line-height: 1.02
+
+prose:
+  margin-bottom: 9.5
+
+cv:
+  bandeau-hauteur: 112
+  haut: 30
+  nom-haut: 12
+  nom-retrait: 4.5
+  metier-resserrement: 3
+  destinataire-gauche: 155
+  objet-espace: 30
+  objet-apres: 14
+  picto-color: $color-encre
+  picto-texte-decalage: 0
+  croisillon-etendue: 0.29
+  nom:
+    font-size: 42
+    letter-spacing: -1
+  metier:
+    font-size: 14
+    font-style: normal
+    letter-spacing: 0
+  lateral:
+    font-size: 10
+    font-color: $color-encre
+  objet:
+    font-style: bold
+    font-size: 15
+    font-color: $color-encre
+    filet-color: $color-or
+    letter-spacing: -0.2
+
+link:
+  font-color: $color-encre

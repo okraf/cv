@@ -1,0 +1,135 @@
+# CV avec photo, noir, blanc et or.
+# Encre et blanc cassé, or en seul accent, jamais en texte sur clair. Jost 400/500, DM Mono pour les dates.
+extends: base
+
+color:
+  blanc-casse: '#F8F8F6'
+  encre: '#121014'
+  or: '#E2BD3C'
+
+font:
+  catalog:
+    Jost:
+      normal: Jost/Jost-Regular.ttf
+      italic: Jost/Jost-Regular.ttf
+      bold: Jost/Jost-Medium.ttf
+      bold_italic: Jost/Jost-Medium.ttf
+    JostTitre:
+      normal: Jost/Jost-Light.ttf
+      bold: Jost/Jost-Medium.ttf
+    DMMono:
+      normal: DM_Mono/DMMono-Regular.ttf
+    PercevalCroix:
+      normal: Perceval_Croix/PercevalCroix-Regular.ttf
+
+page:
+  size: A4
+  margin: 0
+  background-color: $color-blanc-casse
+
+base:
+  font-family: Jost
+  font-size: 8.3
+  font-color: $color-encre
+  line-height: 0.83
+  text-align: left
+
+block:
+  margin-bottom: 3
+
+prose:
+  margin-bottom: 3
+
+link:
+  font-color: $color-blanc-casse
+
+list:
+  indent: 11
+  item-spacing: 1
+  marker-font-color: $color-or
+
+ulist:
+  marker:
+    font-family: PercevalCroix
+    disc:
+      content: "\u271A"
+
+# Géométrie, en points (A4 = 595 x 842)
+cv:
+  fond-color: $color-encre
+  croisillon-color: $color-blanc-casse
+  croisillon-etendue: 0.4
+  croisillon-pas: 28
+  croisillon-opacite: 0.8
+  # ligne du parcours
+  piste-gauche: 216
+  piste-color: $color-encre
+  piste-point-color: $color-or
+  piste-etape-decalage: 7.9
+  lateral-text-align: left
+  lateral-axe: 22
+  colonne-largeur: 203
+  colonne-marge: 15
+  bandeau-hauteur: 196
+  corps-gauche: 229
+  corps-droite: 20
+  dates-largeur: 65
+  haut: 16
+  section-espace: 11
+  entree-espace: 7
+  filet-ecart: 2.2
+  picto-taille: 15
+  picto-color: $color-blanc-casse
+  picto-detail-color: $color-or
+  picto-ligne: 1.5
+  picto-espace: 0
+  picto-texte-decalage: 1.6
+  nom-haut: 24
+  nom-retrait: 7.5
+  metier-resserrement: 9
+  dates-decalage: 2.4
+  nom:
+    font-family: JostTitre
+    font-style: bold
+    font-size: 66
+    font-color: $color-blanc-casse
+    letter-spacing: -1.6
+  metier:
+    font-style: bold
+    font-size: 21
+    font-color: $color-blanc-casse
+    letter-spacing: -0.3
+  specialite:
+    font-style: normal
+    font-size: 15
+    font-color: $color-blanc-casse
+  section:
+    font-style: bold
+    font-size: 19
+    filet-color: $color-or
+    font-color: $color-encre
+    letter-spacing: -0.3
+  lateral:
+    font-size: 8.3
+    font-color: $color-blanc-casse
+  lateral-section:
+    font-style: bold
+    font-size: 19
+    filet-color: $color-or
+    font-color: $color-blanc-casse
+    letter-spacing: -0.3
+  lateral-rubrique:
+    font-style: bold
+    font-size: 8.9
+    font-color: $color-blanc-casse
+  dates:
+    letter-spacing: -0.35
+    font-family: DMMono
+    font-style: normal
+    font-size: 8.3
+  poste:
+    font-style: bold
+    font-size: 11
+  lieu:
+    font-style: normal
+    font-size: 8.7
