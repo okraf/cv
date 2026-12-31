@@ -1,4 +1,4 @@
-= Julien Pollet: Consultant cybersécurité · Build SOC & automatisation
+= Julien Pollet: Ingénieur SRE · Automatisation & fiabilité des plateformes
 :lang: fr
 :pdf-theme: cv-photo
 :pdf-themesdir: {docdir}/themes
@@ -20,35 +20,35 @@ identite:: Nationalité française
 [.lateral]
 == Compétences
 
-[picto=bouclier]
-=== Build SOC
-
-Onboarding de clients, intégration de sources, ateliers d'architecture, qualification d'alertes, Splunk
-
 [picto=terminal]
 === Automatisation
 
-Python, Bash, SOAR (Cortex XSOAR), SaltStack, Ansible, cloud-init, CI/CD, Docker, HashiCorp Vault
-
-[picto=cible]
-=== Pilotage
-
-Couverture MITRE ATT&CK, KPI de maturité du SOC, plan d'action priorisé
-
-[picto=reseau]
-=== Chaîne de collecte
-
-Parsing Elastic ECS, syslog, Rsyslog, collecte API, SIEM, datalake
-
-[picto=serveur]
-=== Infrastructure
-
-Vulture OS (FreeBSD), Ubuntu, Proxmox, VMware, oVirt, OpenVPN, HAProxy, PKI, Grafana
+SaltStack, Python, Bash, Ansible, cloud-init, GitLab, CI/CD, Vault, Terraform
 
 [picto=document]
-=== Cadre
+=== Fiabilité
 
-CISSP en préparation, guides de l'ANSSI, LPM, PSSI, sécurité OT
+Déploiement progressif (canary), rollback, gestion d'incidents, post-mortems, runbooks, diagnostic de bout en bout
+
+[picto=cible]
+=== Observabilité
+
+Grafana, Prometheus, Alerta, Wazuh, chaîne de logs Rsyslog et syslog, OpenSearch, Elastic ECS, Splunk
+
+[picto=serveur]
+=== Systèmes & cloud
+
+Ubuntu, FreeBSD, Docker, VMware, oVirt, Proxmox, Hyper-V, images pour Azure et AWS
+
+[picto=reseau]
+=== Réseau
+
+Pare-feu Fortinet, Stormshield et pfSense, tunnels IPsec, OpenVPN, HAProxy, PKI et certificats
+
+[picto=bouclier]
+=== Sécurité
+
+Suivi des CVE, durcissement, guides de l'ANSSI, CISSP en préparation
 
 [.lateral]
 == Langues
@@ -61,7 +61,6 @@ Anglais : niveau professionnel
 
 [.pictos]
 nature:: Nature
-ia:: Intelligence artificielle
 ballon:: Handball
 epees:: Escrime médiévale (AMHE)
 
@@ -74,35 +73,42 @@ Sorbonne Université, Paris, mention Bien
 Université Paris-Saclay, Orsay
 2016 - 2018:: DUT Informatique +
 Université Paris-Saclay, Orsay
-2014 - 2016:: Baccalauréat STI2D +
-Lycée Louis Bascan, Rambouillet, mention Bien
 
 == Expériences
 
 [horizontal]
-2023 - 2026:: Platform Engineer, onboarding SOC & automatisation +
+2023 - 2026:: Platform Engineer, intégration & automatisation +
 Advens (freelance), Lille
-* Automatisation de la collecte SOC : *600 appliances livrées à 40+ clients*.
-* Build d'une appliance ramené de *1 jour à 1 heure* (Python, Bash, SaltStack).
-* Mise en place et supervision des collectes syslog et API, documents d'architecture générés avec AsciiDoc.
-* Ateliers d'architecture avec les clients : sources utiles au SOC, volumétrie (EPS), réduction du bruit dans les logs.
-* Référent de fait : guidelines, ateliers Blue Team, Ops et développeurs.
-2022 - 2023:: Développeur intégration SIEM, parseurs ECS +
+* Création d'un outil de provisioning (Python, SaltStack, Vault) *devenu le standard d'Advens* : build d'une appliance ramené de *1 jour à 1 heure*.
+* *600 appliances livrées à 40+ clients*, dont Azure et AWS.
+* *Cadrage avec les clients* : architecture étudiée, risques traités en amont.
+* Mises à jour par vagues (canary, SaltStack), rollback système, runbook.
+* *Fiabilité de la collecte*, de l'équipement client à l'arrivée chez Advens.
+* Diagnostic des pertes, post-mortems : bande passante réservée.
+2022 - 2023:: Développeur Python, référent technique +
 Advens (freelance), Lille
-* *100+ parseurs de logs* écrits ou modifiés pour le SOC (Palo Alto, Fortinet, Check Point, Microsoft...).
-* Normalisation Elastic ECS pour des règles d'alerte communes à tous les clients, collectes API en Python.
-* Tests CI/CD avec IOC injectés à chaque release, *une livraison par semaine*.
-* Lead de fait : encadrement technique de *3 développeurs*, revue de code.
+* *100+ parseurs de logs* écrits ou modifiés, collectes API en Python.
+* Responsable des releases : *une livraison par semaine*, tests CI/CD.
+* Encadrement technique de *3 développeurs* : consignes, revue de code.
 2019 - 2021:: Ingénieur cybersécurité, analyste SOC/CERT +
 Informatique CDC, Arcueil
-* Traitement d'alertes automatisé avec le SOAR Cortex XSOAR, bannissement d'IP automatique (Python, Bash).
-* Tableau de bord MITRE ATT&CK, KPI de maturité du SI et plan d'action.
-* Qualification et remédiation des alertes (Splunk), correction des règles, escalade au CERT, analyse du phishing.
+* Préqualification d'alertes et bannissement d'IP automatisés (SOAR, Python).
+* Tableau de bord Splunk de couverture MITRE ATT&CK, KPI de maturité.
+* Qualification et remédiation des alertes, escalade au CERT.
 2018 - 2019:: Technicien cybersécurité, cartographie & sécurité OT +
 Groupe ADP, Orly
-* Cartographie du SI industriel de la centrale électrique d'Orly (ANSSI, LPM, OIV), inventaire de *plus de 100 postes électriques*.
-* Durcissement physique, analyses de risques, propositions de sécurisation.
+* Cartographie du SI industriel d'Orly, *plus de 100 postes électriques*.
 2017 - 2018:: Développeur C# .NET +
 DPii Telecom & Services, Pontoise
-* Outils d'automatisation : clés PKI, conversion PDF, support client N1.
-* Évolution et maintenance d'API de dématérialisation (OCR).
+* Outils d'automatisation (clés PKI, PDF), maintenance d'API.
+
+== Entrepreneuriat
+
+[horizontal]
+2020 - auj.:: Studio de développement, cybersécurité et IA +
+À mon compte, PERCEVAL, Tonquédec
+* Sites et applications web : Docker, Ansible, VPS (OVH, Infomaniak).
+* VM créées avec Terraform, supervision avec Grafana, SIEM Wazuh.
+* Agents IA (Claude Code) reliés à une base de connaissances interne.
+* Modèles auto-hébergés sur GPU (Ollama), déployés avec Ansible.
+* Création de contenu automatisée (Python, n8n) : *une vidéo par jour*.
